@@ -11,7 +11,7 @@
 **required parameters:**
 * key: API Key
 * location: Coordinates location from which to search from `latitude,longitude`
-* radius OR rankby=distance: If radius, the radius in meters in which to search. If rankby=distance, do not include radius.
+* radius OR rankby=distance: If radius, the radius in meters in which to search. If rankby=distance, do not include radius, and one or more parameter of type, keyword, or name is required.
 
 **optional parameters:**
 * keyword: Term to search by including but not limited to name, type, address, reviews
